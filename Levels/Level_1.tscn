@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://bbwmap1ns8a40"]
+
+[ext_resource type="PackedScene" uid="uid://cwtg54lpf1s5m" path="res://Levels/Tank.tscn" id="1_ka50d"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Node2D" parent="." instance=ExtResource("1_ka50d")]
+position = Vector2(280, 257)
+scale = Vector2(-3, inf_neg)
+
+[node name="Tank" parent="." instance=ExtResource("1_ka50d")]
+position = Vector2(266, 142)
+scale = Vector2(0.364, 0.364)

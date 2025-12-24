@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://cwtg54lpf1s5m"]
+
+[ext_resource type="Texture2D" uid="uid://ctg6pknyxpo7e" path="res://Sprites/Hulls_Color_A/Hull_01.png" id="1_pk2qv"]
+[ext_resource type="Script" uid="uid://gomy8o4rd3bi" path="res://Scripts/tankControl.gd" id="2_wrnto"]
+[ext_resource type="Texture2D" uid="uid://b7j1bjcbsa4pe" path="res://Sprites/Weapon_Color_A/Gun_01.png" id="3_2t0wt"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Tank_Body" type="Sprite2D" parent="."]
+texture = ExtResource("1_pk2qv")
+script = ExtResource("2_wrnto")
+
+[node name="Tank_Gun" type="Node2D" parent="Tank_Body"]
+position = Vector2(3, 56)
+
+[node name="Tank_Gun_Mesh" type="Sprite2D" parent="Tank_Body/Tank_Gun"]
+position = Vector2(-1, -71)
+texture = ExtResource("3_2t0wt")
